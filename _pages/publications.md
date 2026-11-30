@@ -360,6 +360,13 @@ nav_order: 2
     white-space: nowrap;
     vertical-align: 1px;
   }
+  a.award-badge {
+    text-decoration: none;
+  }
+  a.award-badge:hover {
+    background: rgba(255, 193, 7, 0.3);
+    text-decoration: none;
+  }
 
   .pub-tabs {
     display: flex;
