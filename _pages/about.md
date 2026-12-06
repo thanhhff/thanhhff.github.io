@@ -2,7 +2,8 @@
 layout: about
 title: about
 permalink: /
-subtitle: "🔬 PhD Candidate @ Nagoya University | Student Researcher @ RIKEN 🇯🇵 | Visiting Researcher @ Universität Freiburg 🇩🇪"
+# subtitle: "🔬 PhD Candidate @ Nagoya University | Student Researcher @ RIKEN 🇯🇵 | Visiting Researcher @ Universität Freiburg 🇩🇪"
+subtitle: "🔬 PhD Candidate @ Nagoya University | Student Researcher @ RIKEN 🇯🇵"
 
 profile:
   align: right
