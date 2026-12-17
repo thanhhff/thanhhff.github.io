@@ -377,6 +377,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-forestmamba-won-the-sustainability-research-award-from-lloyds-banking-group-at-bmvc-2026-lancaster-certificate",
           title: 'Our paper “🌲 ForestMamba” won the Sustainability Research Award from Lloyds Banking Group...',
           description: "",
+          section: "News",},{id: "news-our-paper-unifying-medical-vision-language-learning-across-imaging-modalities-in-vietnamese-a-multimodal-dataset-and-benchmark-has-been-accepted-to-iclr-2027-san-francisco",
+          title: 'Our paper, “Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal...',
+          description: "",
           section: "News",},{
         id: 'social-github',
         title: 'GitHub',
