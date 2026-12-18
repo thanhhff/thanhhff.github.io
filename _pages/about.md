@@ -71,6 +71,14 @@ I am a PhD Candidate at [Nagoya University](https://www.nagoya-u.ac.jp/), specia
     </div>
   </div>
 
+  <div class="about-position-card about-position-card--incoming">
+    <div class="about-position-icon"><i class="fa-solid fa-user-tie"></i></div>
+    <div class="about-position-body">
+      <div class="about-position-title">Specially Appointed Researcher <span class="about-position-badge">Incoming</span></div>
+      <div class="about-position-org"><a href="https://www.tohoku.ac.jp/en/" target="_blank" rel="noopener">Tohoku University</a> &mdash; Japan</div>
+    </div>
+  </div>
+
   {% comment %}
   <div class="about-position-card about-position-card--incoming">
     <div class="about-position-icon"><i class="fa-solid fa-flask"></i></div>
