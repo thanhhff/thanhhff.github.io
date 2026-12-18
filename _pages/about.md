@@ -49,7 +49,7 @@ I am a PhD Candidate at [Nagoya University](https://www.nagoya-u.ac.jp/), specia
     <div class="about-position-icon"><i class="fa-solid fa-microscope"></i></div>
     <div class="about-position-body">
       <div class="about-position-title">Visiting Researcher</div>
-      <div class="about-position-org"><a href="https://ai4life.hust.edu.vn/" target="_blank" rel="noopener">AI4LIFE Institute</a>, <a href="https://hust.edu.vn/" target="_blank" rel="noopener">Hanoi University of Science and Technology</a> &mdash; Vietnam</div>
+      <div class="about-position-org"><a href="https://ai4life.hust.edu.vn/" target="_blank" rel="noopener">AI4LIFE Institute</a>, Hanoi University of Science and Technology &mdash; Vietnam</div>
     </div>
   </div>
 
