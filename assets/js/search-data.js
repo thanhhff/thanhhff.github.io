@@ -380,6 +380,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-unifying-medical-vision-language-learning-across-imaging-modalities-in-vietnamese-a-multimodal-dataset-and-benchmark-has-been-accepted-to-iclr-2027-san-francisco",
           title: 'Our paper, “Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal...',
           description: "",
+          section: "News",},{id: "news-i-was-awarded-a-grant-from-the-research-foundation-for-the-electrotechnology-of-chubu-est-1989-japan",
+          title: 'I was awarded a grant from The Research Foundation for the Electrotechnology of...',
+          description: "",
           section: "News",},{
         id: 'social-github',
         title: 'GitHub',
