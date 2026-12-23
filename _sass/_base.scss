@@ -1408,4 +1408,10 @@ table.table a.news-link {
     --news-link-icon-color: var(--global-slides-color);
     --news-link-icon-opacity: 1;
   }
+
+  // videos use the YouTube red on the icon
+  &.video {
+    --news-link-icon-color: #ff0000;
+    --news-link-icon-opacity: 1;
+  }
 }
